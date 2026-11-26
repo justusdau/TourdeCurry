@@ -37,7 +37,7 @@
           </div>
 
           <div class="info-heading">Ansichten wechseln</div>
-          <p>Unten auf der Karte kannst du zwischen verschiedenen Ansichten wechseln – je nachdem worauf du Wert legst, fall du z.B doch nur nach der Suche  einer schönen Location bist oder die leckerste Mayo finden willst:  :</p>
+          <p>Unten auf der Karte kannst du zwischen verschiedenen Ansichten wechseln – je nachdem worauf du Wert legst, fall du z.B doch nur nach der Suche einer schönen Location bist oder die leckerste Mayo finden willst:</p>
           <div class="info-cats">
             <span>🏆 Gesamt</span>
             <span>🌭 Was n Wurst</span>
@@ -109,6 +109,7 @@
             <span class="filter-label">Jahr</span>
             <div class="pill-group" id="yearFilter">
               <button class="pill active" data-year="all">Alle</button>
+              <button class="pill" data-year="2026">2026</button>
               <button class="pill" data-year="2025">2025</button>
               <button class="pill" data-year="2024">2024</button>
               <button class="pill" data-year="2023">2023</button>
@@ -146,6 +147,8 @@
     <div class="legend-item clickable" data-rclass="r1"><span class="leg-dot r1"></span> Schwach (&lt;3)</div>
     <div class="legend-reset" id="legendReset" hidden>✕ Filter zurücksetzen</div>
   </div>
+
+  <div id="wurstWelcome">🌭</div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script defer src="app.js"></script>
